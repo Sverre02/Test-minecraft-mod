@@ -24,8 +24,6 @@ public class testmodClient {
 
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
-        // Some client setup code
-        testmod.LOGGER.info("HELLO FROM CLIENT SETUP");
-        testmod.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+
     }
 }
